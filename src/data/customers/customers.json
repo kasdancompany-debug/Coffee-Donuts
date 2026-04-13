@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c1",
+    "displayName": "Mrs. Pembroke",
+    "mood": "calm",
+    "orderSummary": "Black coffee, one maple old-fashioned",
+    "dialogueTreeId": "greet_c1"
+  },
+  {
+    "id": "c2",
+    "displayName": "Jordan",
+    "mood": "neutral",
+    "orderSummary": "Large latte, extra hot",
+    "dialogueTreeId": "greet_c2"
+  },
+  {
+    "id": "c3",
+    "displayName": "Avery",
+    "mood": "anxious",
+    "orderSummary": "Jasmine tea, one plain donut",
+    "dialogueTreeId": "greet_c3"
+  }
+]
